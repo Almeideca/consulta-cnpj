@@ -144,3 +144,13 @@ address { font-style: normal; display: grid; gap: 2px; font-size: 17px; }
   .cnaes li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .situacao { width: 100%; }
 }
+
+/* barra de volta ao portfólio */
+nav.portfolio { background: var(--azul); color: #fff; border-bottom: 3px solid var(--amarelo); }
+nav.portfolio .wrap { display: flex; align-items: center; gap: 8px 18px; padding-block: 8px; }
+nav.portfolio a { color: #fff; text-decoration: none; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center; }
+nav.portfolio a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--amarelo); }
+nav.portfolio .marca { font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: 22px; margin-right: auto; }
+nav.portfolio .home { gap: 6px; min-height: 40px; padding: 0 16px; border-radius: 999px; background: var(--amarelo); color: #1b1b3a; border: 2px solid #1b1b3a; font-weight: 700; }
+nav.portfolio .home:hover { background: #fff; text-decoration: none; }
+nav.portfolio a:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 2px; }

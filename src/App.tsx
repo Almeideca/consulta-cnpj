@@ -66,6 +66,13 @@ export default function App() {
 
   return (
     <>
+      <nav className="portfolio" aria-label="Portfólio">
+        <div className="wrap">
+          <a className="marca" href="https://almeideca.github.io/">Gustavo.</a>
+          <a className="home" href="https://almeideca.github.io/"><span aria-hidden="true">←</span> Início</a>
+          <a href="https://almeideca.github.io/projetos.html">Projetos</a>
+        </div>
+      </nav>
       <header className="topo">
         <div className="wrap">
           <div className="titulo">
