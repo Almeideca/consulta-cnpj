@@ -1,0 +1,40 @@
+import type { RespostaApi } from './empresa'
+
+/** Empresa fictícia no formato da BrasilAPI, usada nos testes. */
+export const respostaFicticia: RespostaApi = {
+  cnpj: '98765432000198',
+  razao_social: 'PADARIA PAO QUENTE LTDA',
+  nome_fantasia: 'PAO QUENTE',
+  descricao_situacao_cadastral: 'ATIVA',
+  data_situacao_cadastral: '2019-03-12',
+  descricao_motivo_situacao_cadastral: 'SEM MOTIVO',
+  descricao_identificador_matriz_filial: 'MATRIZ',
+  data_inicio_atividade: '2019-03-12',
+  porte: 'MICRO EMPRESA',
+  natureza_juridica: 'Sociedade Empresária Limitada',
+  capital_social: 50000,
+  opcao_pelo_simples: true,
+  data_opcao_pelo_simples: '2019-03-12',
+  opcao_pelo_mei: false,
+  cnae_fiscal: 1091102,
+  cnae_fiscal_descricao: 'Fabricação de produtos de padaria e confeitaria com predominância de produção própria',
+  cnaes_secundarios: [
+    { codigo: 4721102, descricao: 'Padaria e confeitaria com predominância de revenda' },
+    { codigo: 5611203, descricao: 'Lanchonetes, casas de chá, de sucos e similares' },
+  ],
+  descricao_tipo_de_logradouro: 'RUA',
+  logradouro: 'DAS FLORES',
+  numero: '120',
+  complemento: 'LOJA 2',
+  bairro: 'CENTRO',
+  municipio: 'GUARULHOS',
+  uf: 'SP',
+  cep: '07010000',
+  ddd_telefone_1: '1124445566',
+  ddd_telefone_2: '',
+  email: 'CONTATO@PAOQUENTE.EXEMPLO',
+  qsa: [
+    { nome_socio: 'MARIA EXEMPLO DA SILVA', qualificacao_socio: 'Sócio-Administrador', data_entrada_sociedade: '2019-03-12', faixa_etaria: 'Entre 31 a 40 anos' },
+    { nome_socio: 'JOAO EXEMPLO SOUZA', qualificacao_socio: 'Sócio', data_entrada_sociedade: '2021-08-01', faixa_etaria: '' },
+  ],
+}
